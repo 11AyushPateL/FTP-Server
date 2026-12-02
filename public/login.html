@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign in · IntraShare</title>
+  <meta name="description" content="IntraShare - secure file sharing over your local network" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <main class="shell">
+    <section class="brand-panel">
+      <div class="brand">
+        <span class="logo">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M4 7l8 4 8-4M12 11v10" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand-name">IntraShare</span>
+      </div>
+
+      <h1>Files that never<br />leave your network.</h1>
+      <p class="lede">
+        A private file exchange for your LAN. Sign in to upload, preview and
+        manage shared documents over HTTP &amp; FTP.
+      </p>
+
+      <ul class="feature-list">
+        <li>
+          <span class="dot"></span>
+          <div><strong>Access controlled</strong><small>Only approved accounts can enter</small></div>
+        </li>
+        <li>
+          <span class="dot"></span>
+          <div><strong>Every action logged</strong><small>Hash-chained activity trail</small></div>
+        </li>
+        <li>
+          <span class="dot"></span>
+          <div><strong>Preview in place</strong><small>Images, video, audio and PDF</small></div>
+        </li>
+      </ul>
+
+      <p class="brand-foot">Digital forensics · Chain of custody ready</p>
+    </section>
+
+    <section class="form-panel">
+      <div class="card">
+        <header class="card-head">
+          <span class="pill">
+            <span class="pulse"></span>
+            Secure sign-in
+          </span>
+          <h2>Welcome back</h2>
+          <p>Use your IntraShare credentials to continue.</p>
+        </header>
+
+        <form id="loginForm" novalidate>
+          <div class="field">
+            <label for="username">Username</label>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M4.5 20c.8-3.6 3.8-5.6 7.5-5.6s6.7 2 7.5 5.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+              <input id="username" name="username" type="text" autocomplete="username"
+                     placeholder="admin or user" spellcheck="false" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4.5" y="10" width="15" height="10" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                <path d="M8 10V7.8a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              </svg>
+              <input id="password" name="password" type="password" autocomplete="current-password"
+                     placeholder="Enter your password" required />
+              <button type="button" class="reveal" id="reveal" aria-label="Show password">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12Z"
+                        fill="none" stroke="currentColor" stroke-width="1.6"/>
+                  <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="alert" id="alert" role="alert" hidden></div>
+
+          <button class="submit" id="submit" type="submit">
+            <span class="label">Sign in</span>
+            <span class="spinner" hidden></span>
+          </button>
+        </form>
+
+        <p class="legal">
+          Authorized personnel only. Successful and failed sign-in attempts are
+          recorded with IP address and timestamp.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

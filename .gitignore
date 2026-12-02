@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# runtime state - generated on first boot, never committed
+data/
+ftp-files/*
+!ftp-files/.gitkeep
+
+# local backups / scratch
+_archive_old/
+
+# logs & OS noise
+*.log
+.DS_Store
+Thumbs.db
