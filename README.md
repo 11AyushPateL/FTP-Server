@@ -6,6 +6,14 @@ upload, browse, preview, download and manage shared files from a browser.
 
 Built with **Node.js**, **Express.js**, **Multer** and **FTP-SRV**.
 
+![Login screen](docs/screenshots/01-login.png)
+
+| Dashboard | Inline PDF preview |
+| --- | --- |
+| ![Dashboard](docs/screenshots/02-dashboard.png) | ![Preview](docs/screenshots/03-preview.png) |
+
+![Hash-chained activity log](docs/screenshots/04-activity.png)
+
 \---
 
 ## Features
